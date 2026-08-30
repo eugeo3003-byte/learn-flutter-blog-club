@@ -5,7 +5,8 @@ import 'package:learn_flutter_blog_club/gen/assets.gen.dart';
 import 'package:learn_flutter_blog_club/gen/fonts.gen.dart';
 import 'package:learn_flutter_blog_club/home.dart';
 import 'package:learn_flutter_blog_club/profile.dart';
-import 'package:learn_flutter_blog_club/splash.dart';
+
+// import 'package:learn_flutter_blog_club/splash.dart';
 
 void main() {
   runApp(const MyApp());
